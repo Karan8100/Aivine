@@ -1,0 +1,16 @@
+# Secure API Keys (CRITICAL)
+.env
+
+# Python Virtual Environments & Cache
+venv/
+__pycache__/
+*.pyc
+
+# Generated Blog Content (Ignore all .md files EXCEPT the Readme)
+*.md
+!README.md
+
+# Generated Images Folder
+images/
+/langgraph_tutorial
+/basic_chat_app.py
